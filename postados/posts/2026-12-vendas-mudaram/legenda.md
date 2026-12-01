@@ -15,6 +15,8 @@ Seu negócio já está nessa conversa? Me chama no direct e me conta como você 
 
 Salva pra lembrar quando for repensar suas vendas e arrasta pra ver o passo a passo.
 
+Referência de estilo: @walksbr
+
 .
 .
 .
